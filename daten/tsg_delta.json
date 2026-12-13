@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "bereich": 106000,
+  "d": 0.7,
+  "laufzeit_s": 7,
+  "m": 60,
+  "n": 30
+ },
+ "zellen": [
+  {
+   "CJLOSS": {
+    "irg": 22,
+    "kuerz": 2062.0,
+    "pl": 22,
+    "tausch": 665.0,
+    "zeit": null
+   },
+   "LO": {
+    "irg": 4,
+    "kuerz": 1841.0,
+    "pl": 4,
+    "tausch": 613.0,
+    "zeit": null
+   },
+   "b": 43,
+   "d_soll": 0.7,
+   "delta": "3/4",
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 20,
+   "nur_L": 2,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 57,
+    "kuerz": 3155.0,
+    "pl": 57,
+    "tausch": 1185.0,
+    "zeit": null
+   },
+   "LO": {
+    "irg": 16,
+    "kuerz": 2725.5,
+    "pl": 16,
+    "tausch": 1069.0,
+    "zeit": null
+   },
+   "b": 43,
+   "d_soll": 0.7,
+   "delta": "9/10",
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 41,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 4283.0,
+    "pl": 60,
+    "tausch": 1803.0,
+    "zeit": null
+   },
+   "LO": {
+    "irg": 27,
+    "kuerz": 3662.0,
+    "pl": 27,
+    "tausch": 1626.0,
+    "zeit": null
+   },
+   "b": 43,
+   "d_soll": 0.7,
+   "delta": "99/100",
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 33,
+   "nur_L": 0,
+   "uebersprungen": 0
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "bereich": 105800,
+  "delta": "99/100",
+  "laufzeit_s": 107,
+  "m": 300
+ },
+ "zellen": [
+  {
+   "b": 16,
+   "cj_ung": 0,
+   "d_soll": 1.25,
+   "ex_ger": 122,
+   "ex_ung": 163,
+   "ger": 136,
+   "lo_ger": 38,
+   "lo_ung": 43,
+   "m": 300,
+   "n": 20,
+   "nur_C": 0,
+   "nur_L": 43,
+   "ung": 164
+  },
+  {
+   "b": 13,
+   "cj_ung": 1,
+   "d_soll": 1.5,
+   "ex_ger": 171,
+   "ex_ung": 129,
+   "ger": 171,
+   "lo_ger": 83,
+   "lo_ung": 75,
+   "m": 300,
+   "n": 20,
+   "nur_C": 1,
+   "nur_L": 75,
+   "ung": 129
+  },
+  {
+   "b": 24,
+   "cj_ung": 0,
+   "d_soll": 1.25,
+   "ex_ger": 150,
+   "ex_ung": 150,
+   "ger": 150,
+   "lo_ger": 10,
+   "lo_ung": 15,
+   "m": 300,
+   "n": 30,
+   "nur_C": 0,
+   "nur_L": 15,
+   "ung": 150
+  },
+  {
+   "b": 20,
+   "cj_ung": 0,
+   "d_soll": 1.5,
+   "ex_ger": 154,
+   "ex_ung": 146,
+   "ger": 154,
+   "lo_ger": 30,
+   "lo_ung": 31,
+   "m": 300,
+   "n": 30,
+   "nur_C": 0,
+   "nur_L": 31,
+   "ung": 146
+  },
+  {
+   "b": 32,
+   "cj_ung": 2,
+   "d_soll": 1.25,
+   "ex_ger": 142,
+   "ex_ung": 158,
+   "ger": 142,
+   "lo_ger": 2,
+   "lo_ung": 0,
+   "m": 300,
+   "n": 40,
+   "nur_C": 2,
+   "nur_L": 0,
+   "ung": 158
+  },
+  {
+   "b": 27,
+   "cj_ung": 25,
+   "d_soll": 1.5,
+   "ex_ger": 155,
+   "ex_ung": 145,
+   "ger": 155,
+   "lo_ger": 4,
+   "lo_ung": 4,
+   "m": 300,
+   "n": 40,
+   "nur_C": 23,
+   "nur_L": 2,
+   "ung": 145
+  }
+ ]
+}

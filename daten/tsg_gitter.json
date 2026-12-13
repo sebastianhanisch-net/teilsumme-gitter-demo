@@ -1,0 +1,2262 @@
+{
+ "d50": [
+  {
+   "art": "LO",
+   "boot_median": 0.8922558922558922,
+   "d50": 0.8928571428571428,
+   "n": 20,
+   "nie": 0,
+   "p10": 0.8737076648841354,
+   "p90": 0.928374655647383,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.9032634032634033,
+   "d50": 0.9027777777777778,
+   "n": 20,
+   "nie": 0,
+   "p10": 0.8787878787878788,
+   "p90": 0.9551820728291316,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 1.1111111111111112,
+   "d50": 1.1111111111111112,
+   "n": 20,
+   "nie": 0,
+   "p10": 1.0925925925925926,
+   "p90": 1.1496913580246915,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "CJLOSS",
+   "d50": null,
+   "n": 20,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.6976744186046512,
+   "d50": 0.6976744186046512,
+   "n": 30,
+   "nie": 0,
+   "p10": 0.6833607178968656,
+   "p90": 0.7144027484143765,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.6976744186046512,
+   "d50": 0.6976744186046512,
+   "n": 30,
+   "nie": 0,
+   "p10": 0.6825075834175935,
+   "p90": 0.7123554817275748,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 1.011111111111111,
+   "d50": 1.0138888888888888,
+   "n": 30,
+   "nie": 0,
+   "p10": 0.9861111111111112,
+   "p90": 1.037037037037037,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "CJLOSS",
+   "d50": null,
+   "n": 30,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.5847474953997137,
+   "d50": 0.5861105431745383,
+   "n": 40,
+   "nie": 0,
+   "p10": 0.5680926551769756,
+   "p90": 0.6050865218499533,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.5864999853959166,
+   "d50": 0.5861105431745383,
+   "n": 40,
+   "nie": 0,
+   "p10": 0.5697539698766442,
+   "p90": 0.6066441983630235,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 0.7514068189341279,
+   "d50": 0.7514068189341279,
+   "n": 40,
+   "nie": 0,
+   "p10": 0.7405936224208319,
+   "p90": 0.8255319148936171,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 0.7517746147338998,
+   "d50": 0.7514068189341279,
+   "n": 40,
+   "nie": 0,
+   "p10": 0.7402458882101385,
+   "p90": 0.8240000000000001,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.4818181818181818,
+   "d50": 0.4818181818181818,
+   "n": 50,
+   "nie": 0,
+   "p10": 0.46923076923076923,
+   "p90": 0.5,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.4818181818181818,
+   "d50": 0.4818181818181818,
+   "n": 50,
+   "nie": 0,
+   "p10": 0.46923076923076923,
+   "p90": 0.5,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 0.6493506493506493,
+   "d50": 0.6493506493506493,
+   "n": 50,
+   "nie": 0,
+   "p10": 0.6322811908792194,
+   "p90": 0.6643164773766566,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 0.6493506493506493,
+   "d50": 0.6493506493506493,
+   "n": 50,
+   "nie": 0,
+   "p10": 0.6312241974892577,
+   "p90": 0.663069325041156,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.4,
+   "d50": 0.4,
+   "n": 60,
+   "nie": 0,
+   "p10": 0.3890418353576248,
+   "p90": 0.4234723171565277,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.4,
+   "d50": 0.4,
+   "n": 60,
+   "nie": 0,
+   "p10": 0.387719298245614,
+   "p90": 0.4255639097744361,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 0.528032619775739,
+   "d50": 0.5288335517693316,
+   "n": 60,
+   "nie": 0,
+   "p10": 0.5144167758846658,
+   "p90": 0.5504587155963303,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 0.5288335517693316,
+   "d50": 0.5288335517693316,
+   "n": 60,
+   "nie": 0,
+   "p10": 0.5168195718654435,
+   "p90": 0.544908256880734,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.36339285714285713,
+   "d50": 0.3625,
+   "n": 70,
+   "nie": 0,
+   "p10": 0.33760729613733903,
+   "p90": 0.38,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "LO",
+   "boot_median": 0.3625,
+   "d50": 0.3625,
+   "n": 70,
+   "nie": 0,
+   "p10": 0.33583690987124465,
+   "p90": 0.38333333333333336,
+   "ziel": "irgendeine"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 0.4633699633699634,
+   "d50": 0.4633699633699634,
+   "n": 70,
+   "nie": 0,
+   "p10": 0.44871794871794873,
+   "p90": 0.47435897435897434,
+   "ziel": "eingesetzte"
+  },
+  {
+   "art": "CJLOSS",
+   "boot_median": 0.4658119658119658,
+   "d50": 0.4633699633699634,
+   "n": 70,
+   "nie": 0,
+   "p10": 0.44871794871794873,
+   "p90": 0.47435897435897434,
+   "ziel": "irgendeine"
+  }
+ ],
+ "meta": {
+  "N": "isqrt(n)+2",
+  "bereich_bootstrap": 100500,
+  "bereiche": [
+   101000,
+   101700
+  ],
+  "bootstrap": 400,
+  "delta": "99/100",
+  "hinweis": "Zeiten sind Bänder (belasteter Rechner), nicht Teil der Aussagen",
+  "instanzen_erweiterung": {
+   "60": 20,
+   "70": 12
+  },
+  "instanzen_haupt": {
+   "20": 60,
+   "30": 60,
+   "40": 50,
+   "50": 40
+  },
+  "laufzeit_s": 723,
+  "pruefungen": 5470,
+  "ziel": "gepflanzt"
+ },
+ "zellen": [
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 2397.0,
+    "pl": 60,
+    "tausch": 1513.0,
+    "zeit": 0.015196300002571661
+   },
+   "LO": {
+    "irg": 60,
+    "kuerz": 2247.5,
+    "pl": 60,
+    "tausch": 1424.0,
+    "zeit": 0.013432450003165286
+   },
+   "b": 67,
+   "bereich": 101000,
+   "d_soll": 0.3,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1851.5,
+    "pl": 60,
+    "tausch": 1148.0,
+    "zeit": 0.011356250004610047
+   },
+   "LO": {
+    "irg": 60,
+    "kuerz": 1693.5,
+    "pl": 60,
+    "tausch": 1094.0,
+    "zeit": 0.010027899996202905
+   },
+   "b": 50,
+   "bereich": 101000,
+   "d_soll": 0.4,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1548.5,
+    "pl": 60,
+    "tausch": 935.5,
+    "zeit": 0.009295849995396566
+   },
+   "LO": {
+    "irg": 60,
+    "kuerz": 1382.0,
+    "pl": 60,
+    "tausch": 881.5,
+    "zeit": 0.007870850000472274
+   },
+   "b": 40,
+   "bereich": 101000,
+   "d_soll": 0.5,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1445.5,
+    "pl": 60,
+    "tausch": 864.5,
+    "zeit": 0.00839990000531543
+   },
+   "LO": {
+    "irg": 60,
+    "kuerz": 1296.5,
+    "pl": 60,
+    "tausch": 783.0,
+    "zeit": 0.007030099994153716
+   },
+   "b": 36,
+   "bereich": 101000,
+   "d_soll": 0.55,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1336.5,
+    "pl": 60,
+    "tausch": 789.5,
+    "zeit": 0.007776849997753743
+   },
+   "LO": {
+    "irg": 59,
+    "kuerz": 1175.5,
+    "pl": 59,
+    "tausch": 717.0,
+    "zeit": 0.0063122999999905005
+   },
+   "b": 33,
+   "bereich": 101000,
+   "d_soll": 0.6,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 1,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1245.5,
+    "pl": 60,
+    "tausch": 728.5,
+    "zeit": 0.006953650001378264
+   },
+   "LO": {
+    "irg": 59,
+    "kuerz": 1113.5,
+    "pl": 59,
+    "tausch": 656.0,
+    "zeit": 0.005793450007331558
+   },
+   "b": 31,
+   "bereich": 101000,
+   "d_soll": 0.65,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 1,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1181.5,
+    "pl": 60,
+    "tausch": 704.5,
+    "zeit": 0.006796750007197261
+   },
+   "LO": {
+    "irg": 56,
+    "kuerz": 1071.5,
+    "pl": 56,
+    "tausch": 631.5,
+    "zeit": 0.00556460000370862
+   },
+   "b": 29,
+   "bereich": 101000,
+   "d_soll": 0.7,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 4,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1154.0,
+    "pl": 59,
+    "tausch": 672.5,
+    "zeit": 0.00651829999696929
+   },
+   "LO": {
+    "irg": 47,
+    "kuerz": 997.0,
+    "pl": 47,
+    "tausch": 591.5,
+    "zeit": 0.005080149996501859
+   },
+   "b": 27,
+   "bereich": 101000,
+   "d_soll": 0.75,
+   "eindeutig": 59,
+   "m": 60,
+   "n": 20,
+   "nur_C": 13,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1075.5,
+    "pl": 60,
+    "tausch": 629.5,
+    "zeit": 0.0060731000048690476
+   },
+   "LO": {
+    "irg": 38,
+    "kuerz": 916.5,
+    "pl": 38,
+    "tausch": 536.5,
+    "zeit": 0.0048282499992637895
+   },
+   "b": 25,
+   "bereich": 101000,
+   "d_soll": 0.8,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 22,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 1066.5,
+    "pl": 60,
+    "tausch": 602.5,
+    "zeit": 0.005804899999930058
+   },
+   "LO": {
+    "irg": 41,
+    "kuerz": 899.0,
+    "pl": 41,
+    "tausch": 512.5,
+    "zeit": 0.0044358500017551705
+   },
+   "b": 24,
+   "bereich": 101000,
+   "d_soll": 0.85,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 20,
+   "nur_C": 19,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 982.5,
+    "pl": 57,
+    "tausch": 554.5,
+    "zeit": 0.0056356499990215525
+   },
+   "LO": {
+    "irg": 29,
+    "kuerz": 834.0,
+    "pl": 27,
+    "tausch": 465.5,
+    "zeit": 0.004225999997288454
+   },
+   "b": 22,
+   "bereich": 101000,
+   "d_soll": 0.9,
+   "eindeutig": 55,
+   "m": 60,
+   "n": 20,
+   "nur_C": 31,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 59,
+    "kuerz": 968.5,
+    "pl": 57,
+    "tausch": 546.0,
+    "zeit": 0.005339399998774752
+   },
+   "LO": {
+    "irg": 28,
+    "kuerz": 789.5,
+    "pl": 27,
+    "tausch": 443.5,
+    "zeit": 0.003943650001019705
+   },
+   "b": 21,
+   "bereich": 101000,
+   "d_soll": 0.95,
+   "eindeutig": 55,
+   "m": 60,
+   "n": 20,
+   "nur_C": 31,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 58,
+    "kuerz": 923.5,
+    "pl": 56,
+    "tausch": 501.5,
+    "zeit": 0.0049681500022416
+   },
+   "LO": {
+    "irg": 19,
+    "kuerz": 759.5,
+    "pl": 16,
+    "tausch": 421.0,
+    "zeit": 0.0037372000006143935
+   },
+   "b": 20,
+   "bereich": 101000,
+   "d_soll": 1.0,
+   "eindeutig": 51,
+   "m": 60,
+   "n": 20,
+   "nur_C": 41,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 56,
+    "kuerz": 852.0,
+    "pl": 30,
+    "tausch": 459.5,
+    "zeit": 0.004768350001540966
+   },
+   "LO": {
+    "irg": 16,
+    "kuerz": 696.0,
+    "pl": 6,
+    "tausch": 378.5,
+    "zeit": 0.003613749999203719
+   },
+   "b": 18,
+   "bereich": 101000,
+   "d_soll": 1.1,
+   "eindeutig": 28,
+   "m": 60,
+   "n": 20,
+   "nur_C": 25,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 57,
+    "kuerz": 848.5,
+    "pl": 16,
+    "tausch": 423.0,
+    "zeit": 0.005191349991946481
+   },
+   "LO": {
+    "irg": 20,
+    "kuerz": 638.0,
+    "pl": 3,
+    "tausch": 331.0,
+    "zeit": 0.0033607999939704314
+   },
+   "b": 16,
+   "bereich": 101000,
+   "d_soll": 1.25,
+   "eindeutig": 0,
+   "m": 60,
+   "n": 20,
+   "nur_C": 15,
+   "nur_L": 2,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 57,
+    "kuerz": 718.0,
+    "pl": 1,
+    "tausch": 360.0,
+    "zeit": 0.0039334500033874065
+   },
+   "LO": {
+    "irg": 33,
+    "kuerz": 553.5,
+    "pl": 7,
+    "tausch": 271.5,
+    "zeit": 0.0027446999956737272
+   },
+   "b": 13,
+   "bereich": 101000,
+   "d_soll": 1.5,
+   "eindeutig": 0,
+   "m": 60,
+   "n": 20,
+   "nur_C": 1,
+   "nur_L": 7,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 9722.5,
+    "pl": 60,
+    "tausch": 4272.5,
+    "zeit": 0.07538755000132369
+   },
+   "LO": {
+    "irg": 60,
+    "kuerz": 9298.0,
+    "pl": 60,
+    "tausch": 4134.5,
+    "zeit": 0.06603154999174876
+   },
+   "b": 100,
+   "bereich": 101000,
+   "d_soll": 0.3,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 7360.5,
+    "pl": 60,
+    "tausch": 3150.0,
+    "zeit": 0.053528150005149655
+   },
+   "LO": {
+    "irg": 60,
+    "kuerz": 6818.0,
+    "pl": 60,
+    "tausch": 3072.5,
+    "zeit": 0.04592034999950556
+   },
+   "b": 75,
+   "bereich": 101000,
+   "d_soll": 0.4,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 5789.0,
+    "pl": 60,
+    "tausch": 2521.0,
+    "zeit": 0.040853900005458854
+   },
+   "LO": {
+    "irg": 59,
+    "kuerz": 5341.5,
+    "pl": 59,
+    "tausch": 2380.0,
+    "zeit": 0.0347464999940712
+   },
+   "b": 60,
+   "bereich": 101000,
+   "d_soll": 0.5,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 1,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 5485.5,
+    "pl": 60,
+    "tausch": 2351.0,
+    "zeit": 0.0369614500013995
+   },
+   "LO": {
+    "irg": 51,
+    "kuerz": 4835.0,
+    "pl": 51,
+    "tausch": 2167.0,
+    "zeit": 0.03136069999891333
+   },
+   "b": 55,
+   "bereich": 101000,
+   "d_soll": 0.55,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 9,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 4991.0,
+    "pl": 60,
+    "tausch": 2111.0,
+    "zeit": 0.032664199999999255
+   },
+   "LO": {
+    "irg": 45,
+    "kuerz": 4330.0,
+    "pl": 45,
+    "tausch": 1914.5,
+    "zeit": 0.02659509999648435
+   },
+   "b": 50,
+   "bereich": 101000,
+   "d_soll": 0.6,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 15,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 4525.0,
+    "pl": 60,
+    "tausch": 1929.0,
+    "zeit": 0.029097899998305365
+   },
+   "LO": {
+    "irg": 41,
+    "kuerz": 3925.0,
+    "pl": 41,
+    "tausch": 1756.0,
+    "zeit": 0.023806750003132038
+   },
+   "b": 46,
+   "bereich": 101000,
+   "d_soll": 0.65,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 19,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 4227.0,
+    "pl": 60,
+    "tausch": 1786.0,
+    "zeit": 0.02625705000536982
+   },
+   "LO": {
+    "irg": 30,
+    "kuerz": 3629.0,
+    "pl": 30,
+    "tausch": 1589.5,
+    "zeit": 0.021562850000918843
+   },
+   "b": 43,
+   "bereich": 101000,
+   "d_soll": 0.7,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 30,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 58,
+    "kuerz": 4075.5,
+    "pl": 58,
+    "tausch": 1673.5,
+    "zeit": 0.025381299994478468
+   },
+   "LO": {
+    "irg": 18,
+    "kuerz": 3422.5,
+    "pl": 18,
+    "tausch": 1503.5,
+    "zeit": 0.02001945000665728
+   },
+   "b": 40,
+   "bereich": 101000,
+   "d_soll": 0.75,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 41,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 60,
+    "kuerz": 3767.0,
+    "pl": 60,
+    "tausch": 1578.0,
+    "zeit": 0.024064049997832626
+   },
+   "LO": {
+    "irg": 21,
+    "kuerz": 3248.5,
+    "pl": 21,
+    "tausch": 1398.0,
+    "zeit": 0.019518250002874993
+   },
+   "b": 38,
+   "bereich": 101000,
+   "d_soll": 0.8,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 39,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 53,
+    "kuerz": 3518.5,
+    "pl": 53,
+    "tausch": 1419.5,
+    "zeit": 0.022167949995491654
+   },
+   "LO": {
+    "irg": 8,
+    "kuerz": 2882.0,
+    "pl": 8,
+    "tausch": 1230.0,
+    "zeit": 0.01685015000111889
+   },
+   "b": 35,
+   "bereich": 101000,
+   "d_soll": 0.85,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 45,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 49,
+    "kuerz": 3388.0,
+    "pl": 49,
+    "tausch": 1341.5,
+    "zeit": 0.020115100000111852
+   },
+   "LO": {
+    "irg": 7,
+    "kuerz": 2703.5,
+    "pl": 7,
+    "tausch": 1148.0,
+    "zeit": 0.015401550001115538
+   },
+   "b": 33,
+   "bereich": 101000,
+   "d_soll": 0.9,
+   "eindeutig": 59,
+   "m": 60,
+   "n": 30,
+   "nur_C": 43,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 42,
+    "kuerz": 3280.5,
+    "pl": 42,
+    "tausch": 1287.5,
+    "zeit": 0.019822850001219194
+   },
+   "LO": {
+    "irg": 6,
+    "kuerz": 2648.0,
+    "pl": 6,
+    "tausch": 1125.5,
+    "zeit": 0.015100400007213466
+   },
+   "b": 32,
+   "bereich": 101000,
+   "d_soll": 0.95,
+   "eindeutig": 60,
+   "m": 60,
+   "n": 30,
+   "nur_C": 37,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 37,
+    "kuerz": 2939.0,
+    "pl": 32,
+    "tausch": 1172.0,
+    "zeit": 0.017611549999855924
+   },
+   "LO": {
+    "irg": 5,
+    "kuerz": 2464.5,
+    "pl": 4,
+    "tausch": 1058.5,
+    "zeit": 0.013674599998921622
+   },
+   "b": 30,
+   "bereich": 101000,
+   "d_soll": 1.0,
+   "eindeutig": 52,
+   "m": 60,
+   "n": 30,
+   "nur_C": 30,
+   "nur_L": 2,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 31,
+    "kuerz": 2784.5,
+    "pl": 16,
+    "tausch": 1047.5,
+    "zeit": 0.01630759999534348
+   },
+   "LO": {
+    "irg": 1,
+    "kuerz": 2192.5,
+    "pl": 0,
+    "tausch": 914.5,
+    "zeit": 0.011730749996786471
+   },
+   "b": 27,
+   "bereich": 101000,
+   "d_soll": 1.1,
+   "eindeutig": 20,
+   "m": 60,
+   "n": 30,
+   "nur_C": 16,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 44,
+    "kuerz": 2378.5,
+    "pl": 5,
+    "tausch": 904.0,
+    "zeit": 0.013558899991039652
+   },
+   "LO": {
+    "irg": 3,
+    "kuerz": 1908.5,
+    "pl": 0,
+    "tausch": 780.5,
+    "zeit": 0.01035724999383092
+   },
+   "b": 24,
+   "bereich": 101000,
+   "d_soll": 1.25,
+   "eindeutig": 1,
+   "m": 60,
+   "n": 30,
+   "nur_C": 5,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 50,
+    "kuerz": 1910.5,
+    "pl": 0,
+    "tausch": 688.5,
+    "zeit": 0.010661449996405281
+   },
+   "LO": {
+    "irg": 8,
+    "kuerz": 1530.5,
+    "pl": 0,
+    "tausch": 607.0,
+    "zeit": 0.008236850000685081
+   },
+   "b": 20,
+   "bereich": 101000,
+   "d_soll": 1.5,
+   "eindeutig": 0,
+   "m": 60,
+   "n": 30,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 50,
+    "kuerz": 26394.0,
+    "pl": 50,
+    "tausch": 8445.5,
+    "zeit": 0.20880055000452558
+   },
+   "LO": {
+    "irg": 50,
+    "kuerz": 25001.5,
+    "pl": 50,
+    "tausch": 8266.5,
+    "zeit": 0.18929010000283597
+   },
+   "b": 133,
+   "bereich": 101000,
+   "d_soll": 0.3,
+   "eindeutig": 0,
+   "m": 50,
+   "n": 40,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 50,
+    "kuerz": 18867.0,
+    "pl": 50,
+    "tausch": 6189.0,
+    "zeit": 0.14566810000542318
+   },
+   "LO": {
+    "irg": 49,
+    "kuerz": 17838.5,
+    "pl": 49,
+    "tausch": 5988.0,
+    "zeit": 0.1243257000023732
+   },
+   "b": 100,
+   "bereich": 101000,
+   "d_soll": 0.4,
+   "eindeutig": 0,
+   "m": 50,
+   "n": 40,
+   "nur_C": 1,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 50,
+    "kuerz": 15033.0,
+    "pl": 50,
+    "tausch": 4798.5,
+    "zeit": 0.11557969999557827
+   },
+   "LO": {
+    "irg": 39,
+    "kuerz": 13414.5,
+    "pl": 39,
+    "tausch": 4529.0,
+    "zeit": 0.10201695000432665
+   },
+   "b": 80,
+   "bereich": 101000,
+   "d_soll": 0.5,
+   "eindeutig": 0,
+   "m": 50,
+   "n": 40,
+   "nur_C": 11,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 50,
+    "kuerz": 13209.5,
+    "pl": 50,
+    "tausch": 4279.0,
+    "zeit": 0.10392144999786979
+   },
+   "LO": {
+    "irg": 32,
+    "kuerz": 11767.5,
+    "pl": 32,
+    "tausch": 4060.5,
+    "zeit": 0.08264120000239927
+   },
+   "b": 73,
+   "bereich": 101000,
+   "d_soll": 0.55,
+   "eindeutig": 0,
+   "m": 50,
+   "n": 40,
+   "nur_C": 18,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 49,
+    "kuerz": 12128.0,
+    "pl": 49,
+    "tausch": 3883.0,
+    "zeit": 0.09444145000452409
+   },
+   "LO": {
+    "irg": 23,
+    "kuerz": 10675.0,
+    "pl": 23,
+    "tausch": 3581.0,
+    "zeit": 0.08008809999591904
+   },
+   "b": 67,
+   "bereich": 101000,
+   "d_soll": 0.6,
+   "eindeutig": 0,
+   "m": 50,
+   "n": 40,
+   "nur_C": 26,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 46,
+    "kuerz": 11219.5,
+    "pl": 46,
+    "tausch": 3602.5,
+    "zeit": 0.08420535000186646
+   },
+   "LO": {
+    "irg": 14,
+    "kuerz": 9464.0,
+    "pl": 14,
+    "tausch": 3239.0,
+    "zeit": 0.06603045000520069
+   },
+   "b": 62,
+   "bereich": 101000,
+   "d_soll": 0.65,
+   "eindeutig": 0,
+   "m": 50,
+   "n": 40,
+   "nur_C": 32,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 40,
+    "kuerz": 10004.0,
+    "pl": 40,
+    "tausch": 3217.0,
+    "zeit": 0.07411215000320226
+   },
+   "LO": {
+    "irg": 4,
+    "kuerz": 8713.5,
+    "pl": 4,
+    "tausch": 2939.5,
+    "zeit": 0.05994825000379933
+   },
+   "b": 57,
+   "bereich": 101000,
+   "d_soll": 0.7,
+   "eindeutig": 50,
+   "m": 50,
+   "n": 40,
+   "nur_C": 36,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 24,
+    "kuerz": 8957.0,
+    "pl": 24,
+    "tausch": 2874.0,
+    "zeit": 0.06449425000027986
+   },
+   "LO": {
+    "irg": 1,
+    "kuerz": 7542.5,
+    "pl": 1,
+    "tausch": 2597.5,
+    "zeit": 0.05021899999701418
+   },
+   "b": 53,
+   "bereich": 101000,
+   "d_soll": 0.75,
+   "eindeutig": 50,
+   "m": 50,
+   "n": 40,
+   "nur_C": 23,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 26,
+    "kuerz": 8362.0,
+    "pl": 26,
+    "tausch": 2660.0,
+    "zeit": 0.05563684999651741
+   },
+   "LO": {
+    "irg": 3,
+    "kuerz": 6959.0,
+    "pl": 3,
+    "tausch": 2382.5,
+    "zeit": 0.04504380000435049
+   },
+   "b": 50,
+   "bereich": 101000,
+   "d_soll": 0.8,
+   "eindeutig": 50,
+   "m": 50,
+   "n": 40,
+   "nur_C": 23,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 20,
+    "kuerz": 7744.0,
+    "pl": 20,
+    "tausch": 2428.5,
+    "zeit": 0.05157484999654116
+   },
+   "LO": {
+    "irg": 1,
+    "kuerz": 6459.5,
+    "pl": 1,
+    "tausch": 2184.5,
+    "zeit": 0.04104640000150539
+   },
+   "b": 47,
+   "bereich": 101000,
+   "d_soll": 0.85,
+   "eindeutig": 50,
+   "m": 50,
+   "n": 40,
+   "nur_C": 19,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 6,
+    "kuerz": 7162.5,
+    "pl": 6,
+    "tausch": 2297.0,
+    "zeit": 0.04800154999247752
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 5965.0,
+    "pl": 0,
+    "tausch": 2024.0,
+    "zeit": 0.03678020000370452
+   },
+   "b": 44,
+   "bereich": 101000,
+   "d_soll": 0.9,
+   "eindeutig": 49,
+   "m": 50,
+   "n": 40,
+   "nur_C": 6,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 3,
+    "kuerz": 6183.5,
+    "pl": 3,
+    "tausch": 2003.0,
+    "zeit": 0.04160715000034543
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 5254.0,
+    "pl": 0,
+    "tausch": 1866.0,
+    "zeit": 0.03462484999909066
+   },
+   "b": 42,
+   "bereich": 101000,
+   "d_soll": 0.95,
+   "eindeutig": 49,
+   "m": 50,
+   "n": 40,
+   "nur_C": 3,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 5,
+    "kuerz": 5741.0,
+    "pl": 5,
+    "tausch": 1876.5,
+    "zeit": 0.044633899997279514
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 5071.5,
+    "pl": 0,
+    "tausch": 1776.5,
+    "zeit": 0.03566339999815682
+   },
+   "b": 40,
+   "bereich": 101000,
+   "d_soll": 1.0,
+   "eindeutig": 42,
+   "m": 50,
+   "n": 40,
+   "nur_C": 5,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 2,
+    "kuerz": 4930.0,
+    "pl": 0,
+    "tausch": 1604.0,
+    "zeit": 0.03536434999841731
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 4209.0,
+    "pl": 0,
+    "tausch": 1488.5,
+    "zeit": 0.029771450004773214
+   },
+   "b": 36,
+   "bereich": 101000,
+   "d_soll": 1.1,
+   "eindeutig": 5,
+   "m": 50,
+   "n": 40,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 3,
+    "kuerz": 4117.5,
+    "pl": 0,
+    "tausch": 1351.5,
+    "zeit": 0.030461649999779183
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 3600.0,
+    "pl": 0,
+    "tausch": 1272.0,
+    "zeit": 0.023381150000204798
+   },
+   "b": 32,
+   "bereich": 101000,
+   "d_soll": 1.25,
+   "eindeutig": 0,
+   "m": 50,
+   "n": 40,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 13,
+    "kuerz": 3033.5,
+    "pl": 0,
+    "tausch": 1020.0,
+    "zeit": 0.022248850000323728
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 2698.5,
+    "pl": 0,
+    "tausch": 959.5,
+    "zeit": 0.01843399999779649
+   },
+   "b": 27,
+   "bereich": 101000,
+   "d_soll": 1.5,
+   "eindeutig": 0,
+   "m": 50,
+   "n": 40,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 40,
+    "kuerz": 56248.0,
+    "pl": 40,
+    "tausch": 14193.5,
+    "zeit": 0.5385133500094526
+   },
+   "LO": {
+    "irg": 40,
+    "kuerz": 53642.0,
+    "pl": 40,
+    "tausch": 13771.5,
+    "zeit": 0.4802788500019233
+   },
+   "b": 167,
+   "bereich": 101000,
+   "d_soll": 0.3,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 40,
+    "kuerz": 39057.0,
+    "pl": 40,
+    "tausch": 9983.0,
+    "zeit": 0.340939999994589
+   },
+   "LO": {
+    "irg": 38,
+    "kuerz": 36411.5,
+    "pl": 38,
+    "tausch": 9715.0,
+    "zeit": 0.29602025000349386
+   },
+   "b": 125,
+   "bereich": 101000,
+   "d_soll": 0.4,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 2,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 40,
+    "kuerz": 29510.0,
+    "pl": 40,
+    "tausch": 7623.5,
+    "zeit": 0.23986034999688854
+   },
+   "LO": {
+    "irg": 16,
+    "kuerz": 26579.0,
+    "pl": 16,
+    "tausch": 7231.5,
+    "zeit": 0.2040250999998534
+   },
+   "b": 100,
+   "bereich": 101000,
+   "d_soll": 0.5,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 24,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 36,
+    "kuerz": 25894.5,
+    "pl": 36,
+    "tausch": 6785.0,
+    "zeit": 0.2040867500109016
+   },
+   "LO": {
+    "irg": 7,
+    "kuerz": 23630.5,
+    "pl": 7,
+    "tausch": 6386.5,
+    "zeit": 0.16874285000085365
+   },
+   "b": 91,
+   "bereich": 101000,
+   "d_soll": 0.55,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 29,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 28,
+    "kuerz": 22820.0,
+    "pl": 28,
+    "tausch": 5964.5,
+    "zeit": 0.17566359999909764
+   },
+   "LO": {
+    "irg": 5,
+    "kuerz": 20412.0,
+    "pl": 5,
+    "tausch": 5611.0,
+    "zeit": 0.14526669999759179
+   },
+   "b": 83,
+   "bereich": 101000,
+   "d_soll": 0.6,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 24,
+   "nur_L": 1,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 20,
+    "kuerz": 20142.0,
+    "pl": 20,
+    "tausch": 5357.0,
+    "zeit": 0.15249949999997625
+   },
+   "LO": {
+    "irg": 3,
+    "kuerz": 17904.5,
+    "pl": 3,
+    "tausch": 4983.5,
+    "zeit": 0.1256022999950801
+   },
+   "b": 77,
+   "bereich": 101000,
+   "d_soll": 0.65,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 17,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 9,
+    "kuerz": 17536.5,
+    "pl": 9,
+    "tausch": 4702.0,
+    "zeit": 0.12913695000315784
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 15413.5,
+    "pl": 0,
+    "tausch": 4458.0,
+    "zeit": 0.10743989999900805
+   },
+   "b": 71,
+   "bereich": 101000,
+   "d_soll": 0.7,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 9,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 5,
+    "kuerz": 15462.0,
+    "pl": 5,
+    "tausch": 4153.5,
+    "zeit": 0.11134105000382988
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 13624.0,
+    "pl": 0,
+    "tausch": 3946.0,
+    "zeit": 0.09556110000266926
+   },
+   "b": 67,
+   "bereich": 101000,
+   "d_soll": 0.75,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 5,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 2,
+    "kuerz": 12908.5,
+    "pl": 2,
+    "tausch": 3679.0,
+    "zeit": 0.09497074999671895
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 11891.5,
+    "pl": 0,
+    "tausch": 3535.0,
+    "zeit": 0.08308534999378026
+   },
+   "b": 62,
+   "bereich": 101000,
+   "d_soll": 0.8,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 2,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 1,
+    "kuerz": 11355.0,
+    "pl": 1,
+    "tausch": 3408.5,
+    "zeit": 0.08607979999942472
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 10849.0,
+    "pl": 0,
+    "tausch": 3313.0,
+    "zeit": 0.07636869999259943
+   },
+   "b": 59,
+   "bereich": 101000,
+   "d_soll": 0.85,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 1,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 10609.5,
+    "pl": 0,
+    "tausch": 3145.0,
+    "zeit": 0.07959960000152932
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 9843.0,
+    "pl": 0,
+    "tausch": 3011.0,
+    "zeit": 0.06833655000082217
+   },
+   "b": 56,
+   "bereich": 101000,
+   "d_soll": 0.9,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 9859.5,
+    "pl": 0,
+    "tausch": 2871.5,
+    "zeit": 0.06948790000751615
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 9051.5,
+    "pl": 0,
+    "tausch": 2773.5,
+    "zeit": 0.06497405000118306
+   },
+   "b": 53,
+   "bereich": 101000,
+   "d_soll": 0.95,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 8821.5,
+    "pl": 0,
+    "tausch": 2630.5,
+    "zeit": 0.06606900000042515
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 8135.0,
+    "pl": 0,
+    "tausch": 2539.0,
+    "zeit": 0.05687709999619983
+   },
+   "b": 50,
+   "bereich": 101000,
+   "d_soll": 1.0,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 7479.0,
+    "pl": 0,
+    "tausch": 2294.5,
+    "zeit": 0.058004749997053295
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 6850.0,
+    "pl": 0,
+    "tausch": 2178.5,
+    "zeit": 0.04968180000287248
+   },
+   "b": 45,
+   "bereich": 101000,
+   "d_soll": 1.1,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 6193.5,
+    "pl": 0,
+    "tausch": 1908.0,
+    "zeit": 0.04635289999714587
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 5498.5,
+    "pl": 0,
+    "tausch": 1748.5,
+    "zeit": 0.03944434999721125
+   },
+   "b": 40,
+   "bereich": 101000,
+   "d_soll": 1.25,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 4898.0,
+    "pl": 0,
+    "tausch": 1422.0,
+    "zeit": 0.03738214999611955
+   },
+   "LO": {
+    "irg": 1,
+    "kuerz": 4148.0,
+    "pl": 0,
+    "tausch": 1355.5,
+    "zeit": 0.030768499993428122
+   },
+   "b": 33,
+   "bereich": 101000,
+   "d_soll": 1.5,
+   "eindeutig": 0,
+   "m": 40,
+   "n": 50,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 20,
+    "kuerz": 98684.0,
+    "pl": 20,
+    "tausch": 20532.5,
+    "zeit": 0.9861119499983033
+   },
+   "LO": {
+    "irg": 20,
+    "kuerz": 95785.0,
+    "pl": 20,
+    "tausch": 20253.0,
+    "zeit": 0.8993502000012086
+   },
+   "b": 200,
+   "bereich": 101700,
+   "d_soll": 0.3,
+   "eindeutig": 0,
+   "m": 20,
+   "n": 60,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 20,
+    "kuerz": 82011.5,
+    "pl": 20,
+    "tausch": 17166.0,
+    "zeit": 0.78395399999863
+   },
+   "LO": {
+    "irg": 19,
+    "kuerz": 75965.0,
+    "pl": 19,
+    "tausch": 16387.5,
+    "zeit": 0.681277500007127
+   },
+   "b": 171,
+   "bereich": 101700,
+   "d_soll": 0.35,
+   "eindeutig": 0,
+   "m": 20,
+   "n": 60,
+   "nur_C": 1,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 20,
+    "kuerz": 69549.0,
+    "pl": 20,
+    "tausch": 14668.5,
+    "zeit": 0.6401321499943151
+   },
+   "LO": {
+    "irg": 10,
+    "kuerz": 62343.0,
+    "pl": 10,
+    "tausch": 13906.5,
+    "zeit": 0.536825700000918
+   },
+   "b": 150,
+   "bereich": 101700,
+   "d_soll": 0.4,
+   "eindeutig": 0,
+   "m": 20,
+   "n": 60,
+   "nur_C": 10,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 20,
+    "kuerz": 57935.5,
+    "pl": 20,
+    "tausch": 12606.5,
+    "zeit": 0.5175461999970139
+   },
+   "LO": {
+    "irg": 6,
+    "kuerz": 52053.5,
+    "pl": 6,
+    "tausch": 11762.5,
+    "zeit": 0.4336184000057983
+   },
+   "b": 133,
+   "bereich": 101700,
+   "d_soll": 0.45,
+   "eindeutig": 0,
+   "m": 20,
+   "n": 60,
+   "nur_C": 14,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 14,
+    "kuerz": 47997.0,
+    "pl": 14,
+    "tausch": 10558.0,
+    "zeit": 0.4131423999933759
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 43168.0,
+    "pl": 0,
+    "tausch": 10118.5,
+    "zeit": 0.3555952999959118
+   },
+   "b": 120,
+   "bereich": 101700,
+   "d_soll": 0.5,
+   "eindeutig": 0,
+   "m": 20,
+   "n": 60,
+   "nur_C": 14,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 7,
+    "kuerz": 41346.5,
+    "pl": 7,
+    "tausch": 9260.5,
+    "zeit": 0.34536985000158893
+   },
+   "LO": {
+    "irg": 1,
+    "kuerz": 37186.5,
+    "pl": 1,
+    "tausch": 8871.0,
+    "zeit": 0.29930569999851286
+   },
+   "b": 109,
+   "bereich": 101700,
+   "d_soll": 0.55,
+   "eindeutig": 0,
+   "m": 20,
+   "n": 60,
+   "nur_C": 6,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 4,
+    "kuerz": 33987.0,
+    "pl": 4,
+    "tausch": 7979.5,
+    "zeit": 0.29091224999865517
+   },
+   "LO": {
+    "irg": 1,
+    "kuerz": 31287.5,
+    "pl": 1,
+    "tausch": 7693.0,
+    "zeit": 0.2441376499918988
+   },
+   "b": 100,
+   "bereich": 101700,
+   "d_soll": 0.6,
+   "eindeutig": 0,
+   "m": 20,
+   "n": 60,
+   "nur_C": 3,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 24490.5,
+    "pl": 0,
+    "tausch": 6152.5,
+    "zeit": 0.2057083000036073
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 23462.0,
+    "pl": 0,
+    "tausch": 6053.5,
+    "zeit": 0.1814152500082855
+   },
+   "b": 86,
+   "bereich": 101700,
+   "d_soll": 0.7,
+   "eindeutig": 0,
+   "m": 20,
+   "n": 60,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 12,
+    "kuerz": 162494.0,
+    "pl": 12,
+    "tausch": 28357.5,
+    "zeit": 1.8472788500002935
+   },
+   "LO": {
+    "irg": 10,
+    "kuerz": 153512.5,
+    "pl": 10,
+    "tausch": 27681.5,
+    "zeit": 1.6055796500004362
+   },
+   "b": 233,
+   "bereich": 101700,
+   "d_soll": 0.3,
+   "eindeutig": 0,
+   "m": 12,
+   "n": 70,
+   "nur_C": 2,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 12,
+    "kuerz": 129957.0,
+    "pl": 12,
+    "tausch": 23082.0,
+    "zeit": 1.3650183999998262
+   },
+   "LO": {
+    "irg": 7,
+    "kuerz": 122076.0,
+    "pl": 7,
+    "tausch": 22540.5,
+    "zeit": 1.1899869500048226
+   },
+   "b": 200,
+   "bereich": 101700,
+   "d_soll": 0.35,
+   "eindeutig": 0,
+   "m": 12,
+   "n": 70,
+   "nur_C": 5,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 12,
+    "kuerz": 105639.0,
+    "pl": 12,
+    "tausch": 19405.5,
+    "zeit": 1.063921749999281
+   },
+   "LO": {
+    "irg": 3,
+    "kuerz": 100563.0,
+    "pl": 3,
+    "tausch": 18712.0,
+    "zeit": 0.9270284499943955
+   },
+   "b": 175,
+   "bereich": 101700,
+   "d_soll": 0.4,
+   "eindeutig": 0,
+   "m": 12,
+   "n": 70,
+   "nur_C": 9,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 8,
+    "kuerz": 87041.5,
+    "pl": 8,
+    "tausch": 16562.0,
+    "zeit": 0.8377829000019119
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 79347.5,
+    "pl": 0,
+    "tausch": 15799.0,
+    "zeit": 0.7236066999976174
+   },
+   "b": 156,
+   "bereich": 101700,
+   "d_soll": 0.45,
+   "eindeutig": 0,
+   "m": 12,
+   "n": 70,
+   "nur_C": 8,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 1,
+    "kuerz": 68015.0,
+    "pl": 1,
+    "tausch": 13573.5,
+    "zeit": 0.6333571000068332
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 64915.5,
+    "pl": 0,
+    "tausch": 13481.5,
+    "zeit": 0.5617691500010551
+   },
+   "b": 140,
+   "bereich": 101700,
+   "d_soll": 0.5,
+   "eindeutig": 0,
+   "m": 12,
+   "n": 70,
+   "nur_C": 1,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 56422.0,
+    "pl": 0,
+    "tausch": 11756.5,
+    "zeit": 0.5134206500006258
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 53932.0,
+    "pl": 0,
+    "tausch": 11483.0,
+    "zeit": 0.46046930000011344
+   },
+   "b": 127,
+   "bereich": 101700,
+   "d_soll": 0.55,
+   "eindeutig": 0,
+   "m": 12,
+   "n": 70,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 46334.0,
+    "pl": 0,
+    "tausch": 10127.0,
+    "zeit": 0.42953120000311173
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 45019.0,
+    "pl": 0,
+    "tausch": 9883.0,
+    "zeit": 0.3739141500045662
+   },
+   "b": 117,
+   "bereich": 101700,
+   "d_soll": 0.6,
+   "eindeutig": 0,
+   "m": 12,
+   "n": 70,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  },
+  {
+   "CJLOSS": {
+    "irg": 0,
+    "kuerz": 35409.0,
+    "pl": 0,
+    "tausch": 7914.5,
+    "zeit": 0.3088583999997354
+   },
+   "LO": {
+    "irg": 0,
+    "kuerz": 33442.0,
+    "pl": 0,
+    "tausch": 7811.5,
+    "zeit": 0.2775277000037022
+   },
+   "b": 100,
+   "bereich": 101700,
+   "d_soll": 0.7,
+   "eindeutig": 0,
+   "m": 12,
+   "n": 70,
+   "nur_C": 0,
+   "nur_L": 0,
+   "uebersprungen": 0
+  }
+ ]
+}

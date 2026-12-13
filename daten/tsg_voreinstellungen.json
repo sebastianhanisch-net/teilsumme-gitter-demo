@@ -1,0 +1,74 @@
+{
+ "V1": {
+  "abweichungen": [],
+  "bestaetigt": true,
+  "mess_seeds": 20,
+  "mess_seeds_treffer": 20,
+  "name": "Das Gitter kippt (n = 30)",
+  "standard_9001": true,
+  "standard_text": "d = 0.50: CJLOSS 20/20 (irgendeine 20), LO 20/20; d = 0.79: CJLOSS 19/20 (irgendeine 19), LO 5/20; d = 1.20: CJLOSS 2/20 (irgendeine 12), LO 0/20; CJLOSS besser; Gegenfall ['gleich', 'gleich', 'Lücke im Rauschen']; Instanzen 20, Dichten 3, geändert False",
+  "zeit_max_s": 3.39,
+  "zeit_median_s": 3.3,
+  "zeit_standard_s": 3.3
+ },
+ "V2": {
+  "abweichungen": [],
+  "bestaetigt": true,
+  "mess_seeds": 20,
+  "mess_seeds_treffer": 20,
+  "name": "Gegenfall d > 1 (n = 20)",
+  "standard_9001": true,
+  "standard_text": "d = 0.80: CJLOSS 40/40 (irgendeine 40), LO 31/40; d = 1.25: CJLOSS 12/40 (irgendeine 39), LO 4/40; d = 1.54: CJLOSS 2/40 (irgendeine 35), LO 0/40; CJLOSS besser; Gegenfall ['gleich', 'Gegenfall sichtbar', 'Gegenfall sichtbar']; Instanzen 40, Dichten 3, geändert False",
+  "zeit_max_s": 1.01,
+  "zeit_median_s": 0.97,
+  "zeit_standard_s": 0.97
+ },
+ "V3": {
+  "abweichungen": [],
+  "bestaetigt": true,
+  "mess_seeds": 20,
+  "mess_seeds_treffer": 20,
+  "name": "Leichter Bereich (n = 20)",
+  "standard_9001": true,
+  "standard_text": "d = 0.30: CJLOSS 20/20 (irgendeine 20), LO 20/20; d = 0.40: CJLOSS 20/20 (irgendeine 20), LO 20/20; d = 0.50: CJLOSS 20/20 (irgendeine 20), LO 20/20; beide lösen alle; Gegenfall ['gleich', 'gleich', 'gleich']; Instanzen 20, Dichten 3, geändert False",
+  "zeit_max_s": 1.35,
+  "zeit_median_s": 1.3,
+  "zeit_standard_s": 1.3
+ },
+ "V4": {
+  "abweichungen": [],
+  "bestaetigt": true,
+  "mess_seeds": 20,
+  "mess_seeds_treffer": 20,
+  "name": "Karmarkar–Karp gegen Greedy (n = 160)",
+  "standard_9001": true,
+  "standard_text": "KK besser als Greedy (KK besser in 100, gleich in 0, schlechter in 0 von 100; Vorzeichentest p = 0,000).",
+  "zeit_max_s": 0.02,
+  "zeit_median_s": 0.02,
+  "zeit_standard_s": 0.02
+ },
+ "V5": {
+  "abweichungen": [],
+  "bestaetigt": true,
+  "mess_seeds": 20,
+  "mess_seeds_treffer": 20,
+  "name": "Gegenfall kleine Instanzen (n = 10)",
+  "standard_9001": true,
+  "standard_text": "KK besser als Greedy (KK besser in 253, gleich in 38, schlechter in 9 von 300; Vorzeichentest p = 0,000). Gegenfall: KK ist in 9 Instanzen schlechter als Greedy.",
+  "zeit_max_s": 0.01,
+  "zeit_median_s": 0.01,
+  "zeit_standard_s": 0.01
+ },
+ "V6": {
+  "abweichungen": [],
+  "bestaetigt": true,
+  "mess_seeds": 20,
+  "mess_seeds_treffer": 20,
+  "name": "Falle: Gitter auf Partition (n = 20)",
+  "standard_9001": true,
+  "standard_text": "LO besser: LO findet 26, CJLOSS 0 auf denselben 55 Instanzen mit ungerader Summe (eine Lösung existiert in 55); die 65 Instanzen mit gerader Summe sind für CJLOSS nicht gemessen (p = 0,000).",
+  "zeit_max_s": 0.82,
+  "zeit_median_s": 0.73,
+  "zeit_standard_s": 0.71
+ }
+}
